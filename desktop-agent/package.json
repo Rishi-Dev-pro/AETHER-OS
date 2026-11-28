@@ -1,0 +1,12 @@
+{
+  "name": "aether-desktop-agent",
+  "version": "0.1.0",
+  "description": "Dedicated per-user Windows interactive desktop agent foundation for AETHER OS",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test src/__tests__/*.test.js"
+  }
+}
